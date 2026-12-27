@@ -241,6 +241,33 @@ footer{text-align:center;color:var(--mut);font-size:14px;padding:10px 16px 40px}
 </head>
 <body>
 <nav id="nav"></nav>
+<!-- إعلان الاختبارات -->
+<style>
+#ad{max-width:900px;margin:18px auto 0;padding:0 12px;text-align:center}
+#ad a{display:block;overflow:hidden;background:linear-gradient(135deg,#2f5039,#1c3325);border:3px solid #d9b56a;border-radius:18px;color:#f7e6bd;text-decoration:none;animation:adGlow 2s ease-in-out infinite}
+#ad .t{direction:ltr;overflow:hidden;background:#d9b56a;color:#3a2a1e;font-weight:bold;padding:6px 0;white-space:nowrap}
+#ad .m{display:flex;width:max-content;animation:adMove 22s linear infinite}
+#ad .m div{display:flex;direction:rtl}
+#ad .m span{padding:0 18px}
+#ad .big{font-size:clamp(24px,7vw,38px);font-weight:bold;margin:12px 8px 0;color:#f3dca3}
+#ad .bell{display:inline-block;animation:adRing 1.6s ease-in-out infinite}
+#ad p{margin:4px 12px}
+#ad .btn{display:inline-block;margin:8px 0 16px;padding:8px 26px;border-radius:30px;background:#f3ebdd;color:#1c3325;font-weight:bold;animation:adPulse 1.4s ease-in-out infinite}
+@keyframes adMove{from{transform:translateX(-50%)}to{transform:translateX(0)}}
+@keyframes adGlow{50%{box-shadow:0 0 24px 6px rgba(217,181,106,.75)}}
+@keyframes adPulse{50%{transform:scale(1.08)}}
+@keyframes adRing{0%,60%,100%{transform:rotate(0)}10%,30%,50%{transform:rotate(18deg)}20%,40%{transform:rotate(-18deg)}}
+@media (prefers-reduced-motion:reduce){#ad *{animation:none!important}}
+</style>
+<div id="ad" dir="rtl">
+  <a href="#p6c">
+    <div class="t"><div class="m"><div><span>📚 استعدي مبكرًا</span><span>⏰ نظمي وقتك</span><span>🌙 نامي مبكرًا</span><span>🍎 غذاؤك قوتك</span><span>🌟 بالاجتهاد تتفوقين</span></div><div aria-hidden="true"><span>📚 استعدي مبكرًا</span><span>⏰ نظمي وقتك</span><span>🌙 نامي مبكرًا</span><span>🍎 غذاؤك قوتك</span><span>🌟 بالاجتهاد تتفوقين</span></div></div></div>
+    <div class="big"><span class="bell">🔔</span> استعدي مبكرًا للاختبارات</div>
+    <p>اختبارات الفصل الدراسي الأول.. ابدئي من اليوم!</p>
+    <span class="btn">اضغطي هنا للتوصيات 👈</span>
+  </a>
+</div>
+
 
 <div class="page"><section class="sheet cover" id="p0"><i class="frm"></i>
   <svg class="medal" viewBox="0 0 100 100" fill="none" stroke="#ecd3a8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="50" cy="50" r="47" fill="rgba(255,255,255,.08)" stroke-width="2"/><circle cx="50" cy="50" r="41" stroke-width="1" stroke-dasharray="2 4"/><path d="M50 64V38" stroke-width="6"/><path d="M50 38Q35 24 18 33M50 38Q39 15 25 17M50 38Q50 12 50 12M50 38Q61 15 75 17M50 38Q65 24 82 33" stroke-width="3.5"/><path d="M26 82L74 64M74 82L26 64" stroke-width="4"/></svg>
@@ -252,6 +279,7 @@ footer{text-align:center;color:var(--mut);font-size:14px;padding:10px 16px 40px}
   <div class="crew">
     <div><small>مديرة المدرسة</small><b>الأستاذة نوف الأسمري</b></div>
     <div><small>الوكيلة</small><b>الأستاذة أسماء القحطاني</b></div>
+    <div><small>وكيلة المعلمات</small><b>الأستاذة فاطمة صمغان عسيري</b></div>
     <div><small>إعداد رائدة الشراكة</small><b>الأستاذة نورة الشهري</b></div>
   </div>
 </section></div>
@@ -286,6 +314,19 @@ footer{text-align:center;color:var(--mut);font-size:14px;padding:10px 16px 40px}
       <p>وحب الوطن يبدأ من تفاصيل صغيرة نعلّمها لبناتنا كل يوم: الصدق، والإتقان، واحترام النظام، والاعتزاز باللغة والقيادة والتراث. فلنتعاون جميعًا، أسرةً ومدرسة، على أن نكون لهنّ قدوة صادقة في حب هذا الوطن.</p>
       <div class="quote">وطني الغالي… نبنيه بالعمل والوفاء.</div>
       <p>أشكر كل من أسهم في إخراج هذا العدد، وأتمنى للجميع دوام التوفيق والنجاح.</p>
+    </div>
+  </div>
+</section></div>
+
+<div class="page"><section class="sheet" id="p3c">
+  <h2>كلمة وكيلة المعلمات</h2><div class="bar"></div>
+  <div class="word">
+    <div><div class="avatar"><svg viewBox="0 0 100 100" width="84" height="84" aria-label="شعار وطني" fill="none" stroke="#fff3df" stroke-linecap="round" stroke-linejoin="round"><path d="M50 66V40" stroke-width="7"/><path d="M50 40Q34 24 14 34M50 40Q38 14 22 16M50 40Q50 12 50 10M50 40Q62 14 78 16M50 40Q66 24 86 34" stroke-width="4"/><path d="M22 90L76 68M78 90L24 68" stroke-width="4.5"/><path d="M18 92l8-4M82 92l-8-4" stroke="#e6c79a" stroke-width="5"/></svg></div><div class="who">الأستاذة فاطمة صمغان عسيري<small>وكيلة المعلمات</small></div></div>
+    <div>
+      <p>معلماتي الفاضلات، أنتنّ صانعات الأجيال، وبإخلاصكنّ يثمر العلم وتُغرس القيم في نفوس بناتنا.</p>
+      <p>إن حب الوطن يظهر في إتقان رسالتنا: درس نعدّه بعناية، وطالبة نأخذ بيدها، وقدوة صادقة نقدمها كل يوم. ومع اقتراب الاختبارات فلنكن لبناتنا سندًا، نشجعهن ونطمئنهن ونعينهن على الاستعداد المبكر.</p>
+      <div class="quote">بعطاء المعلمة… يزدهر الوطن.</div>
+      <p>أشكر كل من أسهم في إخراج هذا العدد، وأسأل الله للجميع التوفيق والسداد.</p>
     </div>
   </div>
 </section></div>
@@ -431,7 +472,7 @@ footer{text-align:center;color:var(--mut);font-size:14px;padding:10px 16px 40px}
   <div class="big">كلنا وطن · وطني الغالي</div>
   <p>شكرًا لكل من شارك وأبدع وأسهم في إخراج هذا العدد.<br>حفظ الله وطننا وقيادتنا وشعبنا.</p>
   <div class="plaque">مدرسة فاطمة بنت الخطاب</div>
-  <div class="names"><div class="nm"><small>مديرة المدرسة</small><b>الأستاذة نوف الأسمري</b></div><div class="nm"><small>الوكيلة</small><b>الأستاذة أسماء القحطاني</b></div><div class="nm"><small>إعداد رائدة الشراكة</small><b>الأستاذة نورة الشهري</b></div></div>
+  <div class="names"><div class="nm"><small>مديرة المدرسة</small><b>الأستاذة نوف الأسمري</b></div><div class="nm"><small>الوكيلة</small><b>الأستاذة أسماء القحطاني</b></div><div class="nm"><small>وكيلة المعلمات</small><b>الأستاذة فاطمة صمغان عسيري</b></div><div class="nm"><small>إعداد رائدة الشراكة</small><b>الأستاذة نورة الشهري</b></div></div>
 </section></div>
 
 <div class="md" id="md"><div class="mb"><svg class="mh" viewBox="0 0 460 150" aria-hidden="true"><defs><linearGradient id="mg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#707c40"/><stop offset=".55" stop-color="#56612f"/><stop offset="1" stop-color="#4a2c1a"/></linearGradient></defs>
@@ -452,7 +493,7 @@ footer{text-align:center;color:var(--mut);font-size:14px;padding:10px 16px 40px}
 <footer>❖ مجلة «كلنا وطن» الإلكترونية ❖<br><b>مدرسة فاطمة بنت الخطاب</b> · وطني الغالي</footer>
 
 <script>
-var items=[["الغلاف","p0"],["المحتويات","p1"],["كلمة المديرة","p2"],["كلمة الوكيلة","p3b"],["كلمة الشراكة","p3"],["كلنا وطن","p4"],["معالم بلادي","p4b"],["أرقام مهمة","p4c"],["المكتبة الرقمية","p5"],["كلمات من القلب","p6"],["اكتبي رسالتك","p6b"],["📚 الاختبارات","p6c"],["الخاتمة","p7"]];
+var items=[["الغلاف","p0"],["المحتويات","p1"],["كلمة المديرة","p2"],["كلمة الوكيلة","p3b"],["وكيلة المعلمات","p3c"],["كلمة الشراكة","p3"],["كلنا وطن","p4"],["معالم بلادي","p4b"],["أرقام مهمة","p4c"],["المكتبة الرقمية","p5"],["كلمات من القلب","p6"],["اكتبي رسالتك","p6b"],["📚 الاختبارات","p6c"],["الخاتمة","p7"]];
 function go(id){var e=document.getElementById(id);if(e)e.scrollIntoView({behavior:"smooth"})}
 var n=document.getElementById("nav"),t=document.getElementById("toc");
 items.forEach(function(it,i){
